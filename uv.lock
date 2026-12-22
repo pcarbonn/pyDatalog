@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.10"
 resolution-markers = [
     "python_full_version >= '3.11'",
@@ -102,7 +102,7 @@ wheels = [
 
 [[package]]
 name = "pydatalog"
-version = "0.22.5"
+version = "0.22.6"
 source = { editable = "." }
 
 [package.optional-dependencies]

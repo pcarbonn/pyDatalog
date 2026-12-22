@@ -2,6 +2,10 @@
 
 In bold : changes that may impact existing pyDatalog programs
 
+## 0.22.6 - Dec 22, 2026
+
+* update dependencies
+
 ### 0.22.5 - Nov 17, 2026
 
 Minimum python version:  3.10
